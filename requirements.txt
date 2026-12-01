@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+networkx
+wordcloud
+vaderSentiment
+tqdm
+python-dotenv
+google-api-python-client
+jupyter
